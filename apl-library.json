@@ -1,0 +1,20 @@
+{
+  "name": "logzio_python_handler",
+  "package": "logzio-python-handler",
+  "version": "1.0.0",
+  "title": "مكتبة logzio_python_handler — مكتبة logzio للغة APL للغة APL",
+  "description": "مكتبة logzio للغة APL. كلمات عربية للغة APL تلف حزمة logzio.",
+  "entry": "logzio_python_handler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logzio-python-handler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logzio_python_handler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logzio_python_handler"
+}
