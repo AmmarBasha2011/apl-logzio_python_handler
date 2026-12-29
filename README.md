@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة logzio_python_handler للغة APL
 
 مكتبة logzio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logzio`.
